@@ -54,6 +54,6 @@ C:\ProgramData\aviutl2\Plugin\SYNC_PhotoShot\
 開発中です。大切なプロジェクトを保護して使用してください。
 撮影日入力は今回の機能に含みません。
 
-[ライセンス情報](LICENSE.md) と [第三者コンポーネント](THIRD_PARTY_NOTICES.md) を参照してください。
+[ライセンス情報](LICENSE.md) と [ライセンスと移植元](COMPONENT_NOTICES.md) を参照してください。
 PhotoShot独自コードは GNU General Public License v3（GPL-3.0-only）で公開しています。
 シャッター音はプラグインの初期化時に数式で合成します。生成した音はAviUtl2の作品音声にミックスされます。

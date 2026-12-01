@@ -11,7 +11,7 @@
 - ユーザー指示で SYNC_ParticleFX/setup を参考に、旧Nicomea用だったSetupをPhotoShot専用へ更新。
 - Setup/make_release_zip.bat からWindows PowerShellで同名ps1を実行。既定入力は正式配置先の SYNC_PhotoShot.auf2。ビルド・本体起動・配備・GitHub公開は行わない。
 - Setup/SYNC_PhotoShot.zip を作成し、Setup/SYNC_PhotoShot.catalog.json の末尾バージョンへ収録AUF2のXXH3-128を自動記録。初期版v1.0.0、日付2026-11-15。
-- ZIPは SYNC_PhotoShot/ 配下の11ファイル。本体、配布README、LICENSE.md、THIRD_PARTY_NOTICES.md、関連するGPL/MIT/CC0・来歴文書を収録。MP3原本やテスト画像は含めない。
+- ZIPは SYNC_PhotoShot/ 配下の11ファイル。本体、配布README、LICENSE.md、COMPONENT_NOTICES.md、関連するGPL/MIT/CC0・来歴文書を収録。MP3原本やテスト画像は含めない。
 - JSONのID・表示名・リポジトリ・ZIPパターン・コピー先・同梱ファイルの削除対象を照合する。元のLICENSE.mdに合わせ、独自部分と音源の条件は確認中の表記を維持。
 - 公式カタログのtemplate.jsonに従いimagesは空。画像はカタログ本体で Thumnail/Thumnail.gif を登録する。
 - xxhsum 0.8.4を同階層Nicomeaの既存開発ツールからコピー済み。Win64/Dependencies/xxHash-0.8.4/xxhsum.exe はGit管理外。

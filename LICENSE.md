@@ -10,7 +10,7 @@ PhotoShot のソースコードは [vramwiz/SYNC_PhotoShot](https://github.com/v
 
 ## 外部由来コード
 
-対象・出典・改変内容・本文へのリンクは [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) に整理しています。個別のライセンスは各対象へ適用されます。
+対象・出典・改変内容・本文へのリンクは [COMPONENT_NOTICES.md](COMPONENT_NOTICES.md) に整理しています。個別のライセンスは各対象へ適用されます。
 
 ## 音源・画像
 

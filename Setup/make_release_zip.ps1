@@ -37,9 +37,8 @@ $packageFiles = [ordered]@{
     $pluginName = $tempPlugin
     'README.md' = Join-Path $PSScriptRoot 'README.md'
     'LICENSE.md' = Join-Path $projectDir 'LICENSE.md'
-    'THIRD_PARTY_NOTICES.md' = Join-Path $projectDir 'THIRD_PARTY_NOTICES.md'
+    'COMPONENT_NOTICES.md' = Join-Path $projectDir 'COMPONENT_NOTICES.md'
     'Source/Lib/Smartphone/LICENSE.SYNC_Mine.txt' = Join-Path $projectDir 'Source\Lib\Smartphone\LICENSE.SYNC_Mine.txt'
-    'ThirdParty/LICENSE.AviUtl2-SDK.txt' = Join-Path $projectDir 'ThirdParty\LICENSE.AviUtl2-SDK.txt'
 }
 
 Add-Type -AssemblyName System.IO.Compression, System.IO.Compression.FileSystem

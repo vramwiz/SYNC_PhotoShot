@@ -33,8 +33,8 @@ AviUtl2を終了し、このZIPに同梱されたファイルを削除します�
 
 ## ライセンス・ソース
 
-本体と音源の適用条件は `LICENSE.md`、外部由来コードの出典と適用条件は `THIRD_PARTY_NOTICES.md` を参照してください。
-GPL v3とAviUtl2 SDKのMITライセンス文書を元と同じ相対パスで同梱しています。
+本体と音源の適用条件は `LICENSE.md`、外部由来コードの出典と適用条件は `COMPONENT_NOTICES.md` を参照してください。
+GPL v3のライセンス文書を元と同じ相対パスで同梱しています。
 PhotoShot独自コードは GNU General Public License v3（GPL-3.0-only）で公開しています。カメラ別のシャッター音はプラグインが数式から生成し、作品の音声にミックスします。
 ソース公開先: [vramwiz/SYNC_PhotoShot](https://github.com/vramwiz/SYNC_PhotoShot)
 
@@ -58,11 +58,10 @@ PhotoShot独自コードは GNU General Public License v3（GPL-3.0-only）で�
 バッチは合成音に対応したAUF2を梱包し、ローカルJSONのハッシュを更新します。旧MP3リソースがあるAUF2は検出して停止します。ビルド・本体起動・GitHubへの公開は別途行います。
 同梱対象を変更するときはスクリプトの `$packageFiles` とJSONの `installer.uninstall` を合わせて変更してください。不一致ならZIPを置き換える前に停止します。
 
-ZIP内は `SYNC_PhotoShot/` の下にAUF2、このREADME、`LICENSE.md`、`THIRD_PARTY_NOTICES.md` と次の文書を収録します。
+ZIP内は `SYNC_PhotoShot/` の下にAUF2、このREADME、`LICENSE.md`、`COMPONENT_NOTICES.md` と次の文書を収録します。
 
 ```text
 Source/Lib/Smartphone/LICENSE.SYNC_Mine.txt
-ThirdParty/LICENSE.AviUtl2-SDK.txt
 ```
 
 単体のMP3ファイル、テスト画像、開発用ソース・DCU・DLL、旧Setup設定はZIPへ含めません。

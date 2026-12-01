@@ -1,4 +1,4 @@
-# 第三者コンポーネントと移植元
+# ライセンスと移植元
 
 ## SYNC_Mine / スマホ描画
 
@@ -23,11 +23,7 @@
 旧版で使用したCC0の復号コアとMITの統合コードの来歴は、ソースリポジトリに保存しています。
 [旧版のMP3デコーダー文書](https://github.com/vramwiz/SYNC_PhotoShot/tree/main/ThirdParty/MP3Decoder)
 
-## AviUtl2 SDK
-
-- AviUtl ExEdit2 Plugin SDK、Copyright (c) 2025 Kenkun。
-- 手元の SDK license.txt は MIT。原文を [LICENSE.AviUtl2-SDK.txt](ThirdParty/LICENSE.AviUtl2-SDK.txt) に保持しています。
-- SDK の型と ABI を参照して Delphi 定義を実装しています。SDK の許諾と AviUtl2 本体の配布条件は別です。本体は同梱しません。
+AviUtl2との接続には、VRAMの魔術師が作成したDelphi用SDKを使用しています。
 
 ## 実行・開発基盤
 
